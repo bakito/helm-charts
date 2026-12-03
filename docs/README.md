@@ -509,17 +509,26 @@ App Version **v1.14.3**
 
 ## sealed-secrets-web
 
-#### Version **3.3.2**
+#### Version **3.3.3**
 
-> Generated 2026-08-17T11:30:23.267391846Z
+> Generated 2026-12-03T22:58:59.095921783Z
 
-App Version **v3.3.2**
+App Version **v3.3.3**
 
-[sealed-secrets-web-3.3.2.tgz](https://github.com/bakito/helm-charts/releases/download/sealed-secrets-web-3.3.2/sealed-secrets-web-3.3.2.tgz)
+[sealed-secrets-web-3.3.3.tgz](https://github.com/bakito/helm-charts/releases/download/sealed-secrets-web-3.3.3/sealed-secrets-web-3.3.3.tgz)
 
 
 <details>
   <summary>Older versions</summary>
+  <br/><br/>
+  <h4>Version <strong>3.3.2</strong></h4>
+
+  <blockquote><p>Generated 2026-08-17T11:30:23.267391846Z</p></blockquote>
+
+  <p>App Version <strong>v3.3.2</strong></p>
+  <a href="https://github.com/bakito/helm-charts/releases/download/sealed-secrets-web-3.3.2/sealed-secrets-web-3.3.2.tgz">sealed-secrets-web-3.3.2.tgz</a>
+
+
   <br/><br/>
   <h4>Version <strong>3.3.1</strong></h4>
 
