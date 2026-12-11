@@ -1,6 +1,6 @@
 module github.com/bakito/helm-charts
 
-go 1.27
+go 1.27.5
 
 require (
 	github.com/coreos/go-semver v0.3.1
